@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registro de Usuario</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="contenedor">
+        <form id="formularioRegistro" novalidate autocomplete="off">
+
+            <div class="campo">
+                <input type="text" id="usuario" placeholder="Nombre de usuario" maxlength="16" autocomplete="off">
+                <span class="mensaje-error" id="errorUsuario"></span>
+            </div>
+
+            <div class="campo">
+                <input type="text" id="correo" placeholder="Correo electronico" maxlength="254" autocomplete="off">
+                <span class="mensaje-error" id="errorCorreo"></span>
+            </div>
+
+            <div class="campo">
+                <select id="pais">
+                    <option value="" disabled selected>Selecciona el país</option>
+                    <option value="VE">Venezuela</option>
+                    <option value="CO">Colombia</option>
+                    <option value="AR">Argentina</option>
+                    <option value="MX">México</option>
+                    <option value="ES">España</option>
+                    <option value="US">Estados Unidos</option>
+                    <option value="CL">Chile</option>
+                    <option value="PE">Perú</option>
+                    <option value="EC">Ecuador</option>
+                    <option value="BO">Bolivia</option>
+                    <option value="PY">Paraguay</option>
+                    <option value="UY">Uruguay</option>
+                    <option value="BR">Brasil</option>
+                    <option value="PA">Panamá</option>
+                    <option value="CR">Costa Rica</option>
+                    <option value="DO">República Dominicana</option>
+                    <option value="GT">Guatemala</option>
+                    <option value="HN">Honduras</option>
+                    <option value="SV">El Salvador</option>
+                    <option value="NI">Nicaragua</option>
+                    <option value="CA">Canadá</option>
+                    <option value="GB">Reino Unido</option>
+                    <option value="DE">Alemania</option>
+                    <option value="FR">Francia</option>
+                    <option value="IT">Italia</option>
+                    <option value="PT">Portugal</option>
+                    <option value="JP">Japón</option>
+                    <option value="KR">Corea del Sur</option>
+                </select>
+                <span class="mensaje-error" id="errorPais"></span>
+            </div>
+
+            <div class="campo fila-telefono">
+                <input type="text" id="codigoTelefono" value="" placeholder="---" readonly tabindex="-1">
+                <input type="tel" id="numeroTelefono" placeholder="Numero" autocomplete="off">
+                <span class="mensaje-error" id="errorTelefono"></span>
+            </div>
+
+            <div class="campo">
+                <input type="password" id="password" placeholder="Contraseña" autocomplete="new-password">
+                <span class="mensaje-error" id="errorPassword"></span>
+            </div>
+
+            <div class="campo">
+                <input type="password" id="confirmarPassword" placeholder="Confirmar contraseña" autocomplete="new-password">
+                <span class="mensaje-error" id="errorConfirmarPassword"></span>
+            </div>
+
+            <button type="submit" class="boton-registrar">Registrar</button>
+        </form>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
